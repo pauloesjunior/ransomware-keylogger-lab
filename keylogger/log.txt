@@ -1,0 +1,5 @@
+bloco
+Testando o keylogger
+[Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.down][Key.down][Key.down]
+
+[ESC]	asdfasdfa	asdfasdf[Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right][Key.right]asdfasdfa
